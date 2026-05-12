@@ -1,0 +1,8 @@
+node_modules/
+client/node_modules/
+client/build/
+uploads/
+*.log
+.DS_Store
+.env
+docs/samples/*.real.xml

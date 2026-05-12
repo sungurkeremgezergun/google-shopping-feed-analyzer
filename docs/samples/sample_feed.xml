@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">
+  <channel>
+    <title>Sample Google Shopping Feed</title>
+    <link>https://www.example-store.com</link>
+    <description>Synthetic product feed for testing the XML Feed Analyzer</description>
+
+    <item>
+      <g:id>PROD-001</g:id>
+      <g:title>Wireless Noise-Cancelling Headphones - Black</g:title>
+      <g:description>Over-ear wireless headphones with active noise cancellation, 30-hour battery life, and foldable design. Compatible with all Bluetooth 5.0 devices.</g:description>
+      <g:link>https://www.example-store.com/products/wireless-headphones-black</g:link>
+      <g:image_link>https://www.example-store.com/images/headphones-black.jpg</g:image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>149.99 USD</g:price>
+      <g:brand>AudioMax</g:brand>
+      <g:gtin>0614141999996</g:gtin>
+      <g:google_product_category>Electronics > Audio > Headphones</g:google_product_category>
+    </item>
+
+    <item>
+      <g:id>PROD-002</g:id>
+      <g:title>Stainless Steel Water Bottle 750ml - Matte Blue</g:title>
+      <g:description>Double-wall vacuum-insulated stainless steel water bottle. Keeps drinks cold for 24 hours and hot for 12 hours. BPA-free, leak-proof lid included.</g:description>
+      <g:link>https://www.example-store.com/products/steel-bottle-750ml-blue</g:link>
+      <g:image_link>https://www.example-store.com/images/bottle-blue-750ml.jpg</g:image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>34.99 USD</g:price>
+      <g:sale_price>24.99 USD</g:sale_price>
+      <g:sale_price_effective_date>2026-05-01T00:00:00+00:00/2026-06-01T23:59:59+00:00</g:sale_price_effective_date>
+      <g:brand>HydroGear</g:brand>
+      <g:gtin>0012345678905</g:gtin>
+      <g:google_product_category>Sporting Goods > Outdoor Recreation > Camping & Hiking > Camping Food & Water > Water Bottles</g:google_product_category>
+    </item>
+
+    <item>
+      <g:id>PROD-003</g:id>
+      <g:title>Organic Cotton Unisex T-Shirt - White - M</g:title>
+      <g:description>100% GOTS-certified organic cotton crew-neck t-shirt. Preshrunk, tagless, and available in multiple colors and sizes. Ethically manufactured.</g:description>
+      <g:link>https://www.example-store.com/products/organic-tshirt-white-m</g:link>
+      <g:image_link>https://www.example-store.com/images/tshirt-white-front.jpg</g:image_link>
+      <g:additional_image_link>https://www.example-store.com/images/tshirt-white-back.jpg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>29.99 USD</g:price>
+      <g:brand>EcoWear</g:brand>
+      <g:gtin>0098765432104</g:gtin>
+      <g:item_group_id>organic-tshirt-white</g:item_group_id>
+      <g:color>White</g:color>
+      <g:size>M</g:size>
+      <g:google_product_category>Apparel &amp; Accessories > Clothing > Shirts &amp; Tops</g:google_product_category>
+    </item>
+
+    <item>
+      <g:id>PROD-004</g:id>
+      <g:title>Portable USB-C Hub 7-in-1 - Space Grey</g:title>
+      <g:description>Compact 7-in-1 USB-C hub with 4K HDMI output, 100W Power Delivery pass-through, 2x USB-A 3.0, SD card reader, microSD slot, and USB-C data port. Plug-and-play, no drivers required.</g:description>
+      <g:link>https://www.example-store.com/products/usb-c-hub-7in1-grey</g:link>
+      <g:image_link>https://www.example-store.com/images/usbc-hub-grey.jpg</g:image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>59.99 USD</g:price>
+      <g:brand>ConnectPro</g:brand>
+      <g:mpn>CPH-7IN1-SG</g:mpn>
+      <g:google_product_category>Electronics > Computers > Computer Peripherals > USB Hubs</g:google_product_category>
+    </item>
+
+    <item>
+      <g:id>PROD-005</g:id>
+      <g:title>Bamboo Cutting Board with Juice Groove - Large</g:title>
+      <g:description>Extra-large bamboo cutting board (45 x 30 cm) with deep juice groove and non-slip feet. Naturally antimicrobial and knife-friendly surface. Dishwasher safe.</g:description>
+      <g:link>https://www.example-store.com/products/bamboo-cutting-board-large</g:link>
+      <g:image_link>https://www.example-store.com/images/bamboo-board-large.jpg</g:image_link>
+      <g:condition>new</g:condition>
+      <g:availability>preorder</g:availability>
+      <g:availability_date>2026-06-15T00:00:00+00:00</g:availability_date>
+      <g:price>44.99 USD</g:price>
+      <g:brand>KitchenCraft</g:brand>
+      <g:gtin>0045678901237</g:gtin>
+      <g:google_product_category>Kitchen &amp; Dining > Kitchen Tools &amp; Utensils > Cutting Boards</g:google_product_category>
+    </item>
+
+  </channel>
+</rss>
